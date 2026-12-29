@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.rohitrhtxd.twa",
+        "sha256_cert_fingerprints": ["B0:A2:7D:99:6C:04:B7:A8:47:1F:64:C7:74:75:32:B5:80:E4:7F:25:70:61:65:6E:7C:3F:37:65:B1:E0:7D:34"]
+      }
+    }]
